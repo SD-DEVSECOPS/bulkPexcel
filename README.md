@@ -1,4 +1,4 @@
-# bulkPexcel
+# Thesis related projects, merging excels
 
 Görsel uzaysal ihmal araştırmalarında dijital test sonuçlarını hasta listesine aktarmak, kâğıt üzerindeki çizgi bölme testlerini ölçmek ve iki kaynağın sonuçlarını hasta numarasıyla birleştirmek için üç tarayıcı aracı.
 
